@@ -1,0 +1,17 @@
+#myId p{
+    color: green;
+}
+div[id="Id"] p{
+    color: aqua;
+} 
+
+*{
+    background-color: pink;
+}
+
+button{
+    background-color: lightgray;
+}
+input{
+    background-color: white;
+}
